@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Un contador gira de 1 a 6 mientras se mantiene presionado el botón. Al soltarlo, el valor se congela y se muestra en el display de 7 segmentos. Como el reloj es mucho más rápido que el dedo, el resultado es impredecible.
 
 ## How to test
 
-Explain how to use your project
+Conecta un botón a ui[0] y un display de cátodo común a uo[6:0]. Mantén presionado y suelta.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Botón y display de 7 segmentos.
